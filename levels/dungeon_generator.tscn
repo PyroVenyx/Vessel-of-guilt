@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://xikgu33su2jf"]
+
+[ext_resource type="Script" uid="uid://spi1m2pdh1mf" path="res://levels/dungeon_generator.gd" id="1_667dc"]
+
+[node name="DungeonGenerator" type="Node2D" unique_id=1783213017]
+script = ExtResource("1_667dc")

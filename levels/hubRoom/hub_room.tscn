@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c0h1t4eu0bbfv"]
+
+[sub_resource type="TileSet" id="TileSet_3o6vx"]
+
+[node name="HubRoom" type="Node2D" unique_id=1239117069]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1693785569]
+tile_set = SubResource("TileSet_3o6vx")

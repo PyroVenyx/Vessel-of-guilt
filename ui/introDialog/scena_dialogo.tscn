@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://b1n6y4j35iovw"]
+
+[ext_resource type="Script" uid="uid://b8euog8fbf3ft" path="res://ui/introDialog/scena_dialogo.gd" id="1_7x6hs"]
+
+[node name="ScenaDialogo" type="Control" unique_id=2022115906]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7x6hs")
+
+[node name="SfondoFabbro" type="ColorRect" parent="." unique_id=1199656561]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.16572502, 0, 0.0064641945, 1)
+
+[node name="BoxTesto" type="ColorRect" parent="." unique_id=2090047231]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -387.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0.056291588, 0.056291603, 0.056291595, 1)
+
+[node name="TestoFabbro" type="RichTextLabel" parent="BoxTesto" unique_id=413153172]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 14.0
+offset_right = 2540.0
+offset_bottom = 370.0
+text = "Ah... un altro Vassallo si risveglia."

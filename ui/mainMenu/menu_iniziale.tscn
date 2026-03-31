@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://b3ppsclvm8w0c"]
+
+[ext_resource type="Script" uid="uid://pbwudupwhn4p" path="res://ui/mainMenu/menu_iniziale.gd" id="1_iwegl"]
+[ext_resource type="AudioStream" uid="uid://cc5epr7wamyqj" path="res://ui/mainMenu/Untitled2.ogg" id="2_gut0t"]
+
+[node name="MenuIniziale" type="Control" unique_id=83819795]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_iwegl")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1418512802]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.068798296, 0.06879826, 0.06879828, 1)
+
+[node name="ButtonMargin" type="MarginContainer" parent="." unique_id=1508575732]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 516.0
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 100
+
+[node name="ButtonContainer" type="VBoxContainer" parent="ButtonMargin" unique_id=1045364753]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="TastoGioca" type="Button" parent="ButtonMargin/ButtonContainer" unique_id=603163048]
+layout_mode = 2
+text = "Inizia il sacrificio"
+
+[node name="TastoEsci" type="Button" parent="ButtonMargin/ButtonContainer" unique_id=114347952]
+layout_mode = 2
+text = "Esci"
+
+[node name="MusicaMenu" type="AudioStreamPlayer2D" parent="." unique_id=366399974]
+stream = ExtResource("2_gut0t")
+autoplay = true
+
+[connection signal="pressed" from="ButtonMargin/ButtonContainer/TastoGioca" to="." method="_on_tasto_gioca_pressed"]
+[connection signal="pressed" from="ButtonMargin/ButtonContainer/TastoEsci" to="." method="_on_tasto_esci_pressed"]
